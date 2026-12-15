@@ -1,0 +1,428 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04D369B6302EF69E08FB3397 /* DMeshUI in Frameworks */ = {isa = PBXBuildFile; productRef = 3F3FD49765875F538DF11945 /* DMeshUI */; };
+		0F2081B36C0C7C3411135A94 /* DMeshBottomBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8ED047535F3D9AA3497EE17 /* DMeshBottomBar.swift */; };
+		4FB941364E5FAEB5D021AF02 /* DMeshPremiumHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E1ABACB3E1D01BBE31DE3F7 /* DMeshPremiumHomeView.swift */; };
+		500380BC02F73A03F964E466 /* DMeshPremiumDiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 294D88B107A386C7E981E544 /* DMeshPremiumDiagnosticsView.swift */; };
+		64263F2DEF4122F7B72FD57F /* DMeshIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6D53C3A3B99CE6BBD8629D7 /* DMeshIOSApp.swift */; };
+		6C8E852463FDE73AF101D868 /* DMeshMetric.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A9DDF448EA2FB8F1F696E8C /* DMeshMetric.swift */; };
+		78EB807796BFFBCA272BA3FF /* DMeshPersistence in Frameworks */ = {isa = PBXBuildFile; productRef = D8B0AAFB20F797783879640A /* DMeshPersistence */; };
+		7C24050B64C90DCA4BE62C0F /* DMeshPremiumSOSView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59378F2F811B49DA361FCE1D /* DMeshPremiumSOSView.swift */; };
+		81C795AC9CD3A9A1FFDD8623 /* DMeshSecurity in Frameworks */ = {isa = PBXBuildFile; productRef = 01A1FAAB38C7101880CC4EE2 /* DMeshSecurity */; };
+		A38858A57556C2147A8BFA79 /* DMeshMesh in Frameworks */ = {isa = PBXBuildFile; productRef = 013CCB9ACB3FBBAD4A478862 /* DMeshMesh */; };
+		A59E3395C52868E1A3806990 /* DMeshPremiumMessagesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 096FACF14E20C1982B77BFA3 /* DMeshPremiumMessagesView.swift */; };
+		B82324CECEE61A247523224D /* DMeshCore in Frameworks */ = {isa = PBXBuildFile; productRef = 37EF56BCB0EB9C91F9BC0C24 /* DMeshCore */; };
+		BB13D64F859A9847DCB6C4E5 /* DMeshDiagnosticCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3C7912FC30FB07C6DAC60C /* DMeshDiagnosticCard.swift */; };
+		CB2885DFD9D52F5BBE4F8BB2 /* DMeshTransport in Frameworks */ = {isa = PBXBuildFile; productRef = 300864CC5CE6C3E0FE5EBE80 /* DMeshTransport */; };
+		DDCF42AAD86725387ED0F79F /* DMeshRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9580F94F8B068B48E1F3B4C /* DMeshRootView.swift */; };
+		E111000129B7F1A000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E111000229B7F1A000000001 /* Assets.xcassets */; };
+		F295B317D6D4AEBF507473FC /* DMeshSystemRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 712DC03205506E8345CCFB21 /* DMeshSystemRow.swift */; };
+		FB775DA40A47F816E0B268E7 /* DMeshPremiumNodesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65749E431C5EFD78E77F48D8 /* DMeshPremiumNodesView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		096FACF14E20C1982B77BFA3 /* DMeshPremiumMessagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshPremiumMessagesView.swift; sourceTree = "<group>"; };
+		0E1ABACB3E1D01BBE31DE3F7 /* DMeshPremiumHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshPremiumHomeView.swift; sourceTree = "<group>"; };
+		294D88B107A386C7E981E544 /* DMeshPremiumDiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshPremiumDiagnosticsView.swift; sourceTree = "<group>"; };
+		2B3C7912FC30FB07C6DAC60C /* DMeshDiagnosticCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshDiagnosticCard.swift; sourceTree = "<group>"; };
+		59378F2F811B49DA361FCE1D /* DMeshPremiumSOSView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshPremiumSOSView.swift; sourceTree = "<group>"; };
+		65749E431C5EFD78E77F48D8 /* DMeshPremiumNodesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshPremiumNodesView.swift; sourceTree = "<group>"; };
+		712DC03205506E8345CCFB21 /* DMeshSystemRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshSystemRow.swift; sourceTree = "<group>"; };
+		8A9DDF448EA2FB8F1F696E8C /* DMeshMetric.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshMetric.swift; sourceTree = "<group>"; };
+		9CFBA091D0E680CE5919E275 /* D-MESH.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "D-MESH.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D45695C6CFC0D0D74C9F968 /* disaster_communication */ = {isa = PBXFileReference; lastKnownFileType = folder; name = disaster_communication; path = .; sourceTree = SOURCE_ROOT; };
+		B6D53C3A3B99CE6BBD8629D7 /* DMeshIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshIOSApp.swift; sourceTree = "<group>"; };
+		D8ED047535F3D9AA3497EE17 /* DMeshBottomBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshBottomBar.swift; sourceTree = "<group>"; };
+		E111000229B7F1A000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F184F9F10267B26A700F89F2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F9580F94F8B068B48E1F3B4C /* DMeshRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DMeshRootView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A5F9F71F6A8CB0489B93A034 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B82324CECEE61A247523224D /* DMeshCore in Frameworks */,
+				CB2885DFD9D52F5BBE4F8BB2 /* DMeshTransport in Frameworks */,
+				A38858A57556C2147A8BFA79 /* DMeshMesh in Frameworks */,
+				78EB807796BFFBCA272BA3FF /* DMeshPersistence in Frameworks */,
+				81C795AC9CD3A9A1FFDD8623 /* DMeshSecurity in Frameworks */,
+				04D369B6302EF69E08FB3397 /* DMeshUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		169719ABE1C755024011379D /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				9D45695C6CFC0D0D74C9F968 /* disaster_communication */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		D361E4025A57DF7E767DD714 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				D8ED047535F3D9AA3497EE17 /* DMeshBottomBar.swift */,
+				2B3C7912FC30FB07C6DAC60C /* DMeshDiagnosticCard.swift */,
+				B6D53C3A3B99CE6BBD8629D7 /* DMeshIOSApp.swift */,
+				8A9DDF448EA2FB8F1F696E8C /* DMeshMetric.swift */,
+				294D88B107A386C7E981E544 /* DMeshPremiumDiagnosticsView.swift */,
+				0E1ABACB3E1D01BBE31DE3F7 /* DMeshPremiumHomeView.swift */,
+				096FACF14E20C1982B77BFA3 /* DMeshPremiumMessagesView.swift */,
+				65749E431C5EFD78E77F48D8 /* DMeshPremiumNodesView.swift */,
+				59378F2F811B49DA361FCE1D /* DMeshPremiumSOSView.swift */,
+				F9580F94F8B068B48E1F3B4C /* DMeshRootView.swift */,
+				712DC03205506E8345CCFB21 /* DMeshSystemRow.swift */,
+				F184F9F10267B26A700F89F2 /* Info.plist */,
+				E111000229B7F1A000000001 /* Assets.xcassets */,
+			);
+			name = iOS;
+			path = Apps/iOS;
+			sourceTree = "<group>";
+		};
+		E380B053923115D8CB4B4ACB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9CFBA091D0E680CE5919E275 /* D-MESH.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F1D19AFD60C639C015D0D5A1 = {
+			isa = PBXGroup;
+			children = (
+				D361E4025A57DF7E767DD714 /* iOS */,
+				169719ABE1C755024011379D /* Packages */,
+				E380B053923115D8CB4B4ACB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		251C544DF1CC68E0EC43B207 /* DMesh-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D1AEA155016B8168651B8D2 /* Build configuration list for PBXNativeTarget "DMesh-iOS" */;
+			buildPhases = (
+				234FEBD3B839DAB1B3AD6DEE /* Sources */,
+				A5F9F71F6A8CB0489B93A034 /* Frameworks */,
+				E111000329B7F1A000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "DMesh-iOS";
+			packageProductDependencies = (
+				37EF56BCB0EB9C91F9BC0C24 /* DMeshCore */,
+				300864CC5CE6C3E0FE5EBE80 /* DMeshTransport */,
+				013CCB9ACB3FBBAD4A478862 /* DMeshMesh */,
+				D8B0AAFB20F797783879640A /* DMeshPersistence */,
+				01A1FAAB38C7101880CC4EE2 /* DMeshSecurity */,
+				3F3FD49765875F538DF11945 /* DMeshUI */,
+			);
+			productName = "DMesh-iOS";
+			productReference = 9CFBA091D0E680CE5919E275 /* D-MESH.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4FF58C6D25661E6D8345644A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 077C9EDBD0CEBDEFBB4B488E /* Build configuration list for PBXProject "DMesh" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F1D19AFD60C639C015D0D5A1;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C87322A8074E32117662BD0E /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E380B053923115D8CB4B4ACB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				251C544DF1CC68E0EC43B207 /* DMesh-iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E111000329B7F1A000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E111000129B7F1A000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		234FEBD3B839DAB1B3AD6DEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F2081B36C0C7C3411135A94 /* DMeshBottomBar.swift in Sources */,
+				BB13D64F859A9847DCB6C4E5 /* DMeshDiagnosticCard.swift in Sources */,
+				64263F2DEF4122F7B72FD57F /* DMeshIOSApp.swift in Sources */,
+				6C8E852463FDE73AF101D868 /* DMeshMetric.swift in Sources */,
+				500380BC02F73A03F964E466 /* DMeshPremiumDiagnosticsView.swift in Sources */,
+				4FB941364E5FAEB5D021AF02 /* DMeshPremiumHomeView.swift in Sources */,
+				A59E3395C52868E1A3806990 /* DMeshPremiumMessagesView.swift in Sources */,
+				FB775DA40A47F816E0B268E7 /* DMeshPremiumNodesView.swift in Sources */,
+				7C24050B64C90DCA4BE62C0F /* DMeshPremiumSOSView.swift in Sources */,
+				DDCF42AAD86725387ED0F79F /* DMeshRootView.swift in Sources */,
+				F295B317D6D4AEBF507473FC /* DMeshSystemRow.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		319C879743CB0A5C3C018E8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9A5999F87C770D5379F71E72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 8JWHPDKVY6;
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/iOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mihirruwala.dmesh;
+				PRODUCT_NAME = "D-MESH";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9CF52452C04C8F38CA1E9F91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BE2CA7E5B3CB32E9F322778B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 8JWHPDKVY6;
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/iOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mihirruwala.dmesh;
+				PRODUCT_NAME = "D-MESH";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		077C9EDBD0CEBDEFBB4B488E /* Build configuration list for PBXProject "DMesh" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				319C879743CB0A5C3C018E8E /* Debug */,
+				9CF52452C04C8F38CA1E9F91 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7D1AEA155016B8168651B8D2 /* Build configuration list for PBXNativeTarget "DMesh-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE2CA7E5B3CB32E9F322778B /* Debug */,
+				9A5999F87C770D5379F71E72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C87322A8074E32117662BD0E /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		013CCB9ACB3FBBAD4A478862 /* DMeshMesh */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DMeshMesh;
+		};
+		01A1FAAB38C7101880CC4EE2 /* DMeshSecurity */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DMeshSecurity;
+		};
+		300864CC5CE6C3E0FE5EBE80 /* DMeshTransport */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DMeshTransport;
+		};
+		37EF56BCB0EB9C91F9BC0C24 /* DMeshCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DMeshCore;
+		};
+		3F3FD49765875F538DF11945 /* DMeshUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DMeshUI;
+		};
+		D8B0AAFB20F797783879640A /* DMeshPersistence */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DMeshPersistence;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4FF58C6D25661E6D8345644A /* Project object */;
+}

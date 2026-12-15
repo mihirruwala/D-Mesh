@@ -1,0 +1,63 @@
+name: DMesh
+options:
+  bundleIdPrefix: com.aryanagrawal
+  deploymentTarget:
+    iOS: "16.0"
+    macOS: "13.0"
+  xcodeVersion: "15.0"
+
+packages:
+  DMeshLocal:
+    path: .
+
+targets:
+  DMesh-iOS:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/iOS
+    dependencies:
+      - package: DMeshLocal
+        product: DMeshCore
+      - package: DMeshLocal
+        product: DMeshTransport
+      - package: DMeshLocal
+        product: DMeshMesh
+      - package: DMeshLocal
+        product: DMeshPersistence
+      - package: DMeshLocal
+        product: DMeshSecurity
+      - package: DMeshLocal
+        product: DMeshUI
+    info:
+      path: Apps/iOS/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        LSRequiresIPhoneOS: true
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        NSBonjourServices:
+          - _dmesh-p2p._tcp
+          - _dmesh-p2p._udp
+        NSLocalNetworkUsageDescription: "D-MESH requires local network access to discover and establish direct peer-to-peer communication with nearby survivor and rescue devices without internet."
+        NSLocationWhenInUseUsageDescription: "D-MESH attaches your precise GPS coordinates to SOS alerts so search and rescue teams can locate you."
+        NSLocationAlwaysAndWhenInUseUsageDescription: "D-MESH provides continuous location updates for disaster triage."
+        UIBackgroundModes:
+          - location
+          - bluetooth-central
+          - bluetooth-peripheral
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_NAME: "D-MESH"
+        PRODUCT_BUNDLE_IDENTIFIER: "com.mihirruwala.dmesh"
+        INFOPLIST_FILE: "Apps/iOS/Info.plist"
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_IDENTITY: "Apple Development"
+        DEVELOPMENT_TEAM: "8JWHPDKVY6"
+        CODE_SIGNING_ALLOWED: YES
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_BITCODE: NO

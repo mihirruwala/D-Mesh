@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+# raw field logs contain GPS fixes; only summaries are published
+field-test/logs/
